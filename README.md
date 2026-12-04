@@ -4,7 +4,7 @@ I automate everything that ships or breaks: deployments, releases, certificates,
 
 20+ years in enterprise infrastructure, 10+ of them in DevOps and automation, mostly across Azure, AWS and the Windows systems underneath them.
 
-**[Links](https://links.mikedopp.com)** · **[Portfolio](https://mikedopp.github.io)** · **[LinkedIn](https://www.linkedin.com/in/mikedopp)** · **[Email](mailto:mikedopp@mikedopp.com)** · **[Profile](https://github.com/mikedopp/Profile)**
+**[Links](https://links.mikedopp.com/?ref=github)** · **[Portfolio](https://mikedopp.github.io)** · **[LinkedIn](https://www.linkedin.com/in/mikedopp)** · **[Email](mailto:mikedopp@mikedopp.com)** · **[Profile](https://github.com/mikedopp/Profile)**
 
 ## Public work
 
